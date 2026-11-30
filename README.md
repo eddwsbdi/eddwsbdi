@@ -10,7 +10,15 @@ I'm a Software Engineering student passionate about building web applications an
 - 🚀 Building projects to improve my programming skills.
 - 📚 Always learning and exploring new technologies.
 
-### 🛠️ Technologies & Tools
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&theme=tokyonight)
+
 
 ### 🛠️ Technologies & Tools
 
