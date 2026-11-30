@@ -13,7 +13,6 @@ I'm a Software Engineering student passionate about building web applications an
 
 ---
 
-
 ### 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&bg_color=ffffff&title_color=2563eb&text_color=374151&icon_color=2563eb&border_color=e5e7eb)
