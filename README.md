@@ -1,21 +1,35 @@
 
 # Hi there, I'm Eddy! 👋
 
-### 💻 Aspiring Full Stack Developer
+### 💻 Aspiring Full Stack Developer | Software Engineering Student
 
-I'm a Software Engineering student passionate about building web applications and learning new technologies.
+Welcome to my GitHub profile! I'm a Software Engineering student with an interest in building web applications, developing backend systems and exploring modern technologies.
 
-- 🎓 Currently studying Information Technology.
-- 🌱 Learning Full Stack Development.
-- 💻 Interested in frontend and backend development.
-- 🚀 Building projects to improve my programming skills.
-- 📚 Always learning and exploring new technologies.
+I enjoy learning how different technologies work together to create useful applications. Through academic projects, personal projects and hands-on practice, I'm continuously improving my programming and problem-solving skills.
+
+My main interests are full-stack development, backend development, database management and software engineering.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Currently pursuing a degree in Information Technology, specialising in Software Engineering.
+- 💻 Interested in both frontend and backend development.
+- 🌱 Continuously learning new programming languages, frameworks and development tools.
+- 🚀 Enjoy building practical applications and exploring new technologies.
+- 🗄️ Interested in database design, management and integration.
+- 🔧 Enjoy working with REST APIs and connecting different software components.
+- 📦 Exploring containerisation and application deployment using Docker.
+- 📚 Always looking for opportunities to improve my technical knowledge.
+- 🎯 Working towards becoming a well-rounded Full Stack Developer.
 
 ---
 
 ### 🛠️ Technologies & Tools
 
-**Frontend**
+Here are some of the technologies and tools I have worked with or am currently learning.
+
+**Frontend Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -23,26 +37,86 @@ I'm a Software Engineering student passionate about building web applications an
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-**Backend**
+**Backend Development**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-**Database**
+**Database Management**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 
-**Tools**
+**Development Tools & Technologies**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 ---
 
+### 💡 Areas of Interest
+
+I'm particularly interested in developing my skills in the following areas:
+
+- **Full Stack Development:** Building complete web applications with frontend and backend technologies.
+- **Backend Development:** Creating REST APIs, implementing business logic and developing server-side applications.
+- **Frontend Development:** Designing responsive and user-friendly interfaces.
+- **Database Management:** Designing relational databases and managing application data using SQL.
+- **Software Development:** Understanding software architecture, development practices and application maintenance.
+- **DevOps & Deployment:** Learning how to containerise and deploy applications using Docker.
+
+---
+
+### 📂 Featured Projects
+
+Here are some of the projects I have worked on.
+
+#### 🔬 1. ResTrack – Research Management System
+
+[![ResTrack Repository](https://img.shields.io/badge/GitHub-ResTrack_Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/eddwsbdi/ResTrack-Portfolio)
+
+A research management REST API developed using Java and Spring Boot, with PostgreSQL as its database.
+
+The project focuses on managing research-related information through RESTful endpoints and demonstrates backend application development, database integration and containerisation.
+
+**Key Features:**
+- RESTful API development.
+- CRUD operations for managing application data.
+- PostgreSQL database integration.
+- Spring Data JPA for database operations.
+- Docker and Docker Compose for containerised deployment.
+- Structured backend architecture using controllers, services and repositories.
+
+**Technologies Used:**
+
+Java · Spring Boot · Spring Data JPA · PostgreSQL · SQL · Docker · Docker Compose · Maven
+
+[View Repository](https://github.com/eddwsbdi/ResTrack-Portfolio)
+
+---
+
+### 📈 What I'm Currently Learning
+
+I believe software development is a continuous learning process. I'm currently focusing on improving my knowledge and practical skills in:
+
+- Angular and TypeScript for frontend development.
+- Java and Spring Boot for backend development.
+- REST API integration between frontend and backend applications.
+- PostgreSQL and relational database management.
+- Docker for application containerisation.
+- Git and GitHub for version control and project collaboration.
+
+My goal is to combine these skills to develop complete, practical and maintainable web applications.
+
+---
+
 ### 📊 GitHub Statistics
+
+I use GitHub to manage my projects, track my development progress and share what I have been learning.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&bg_color=ffffff&title_color=2563eb&text_color=374151&icon_color=2563eb&border_color=e5e7eb)
 
@@ -52,26 +126,28 @@ I'm a Software Engineering student passionate about building web applications an
 
 ---
 
+### 🎯 My Goals
 
-### 📂 Featured Projects
+As I continue my journey in software engineering, I aim to:
 
-#### 🔬 [ResTrack – Research Management System](https://github.com/eddwsbdi/ResTrack-Portfolio)
+- Build more practical full-stack applications.
+- Strengthen my programming and problem-solving abilities.
+- Improve my understanding of software architecture and development practices.
+- Gain more experience working with different frameworks and technologies.
+- Create meaningful projects that demonstrate my technical abilities.
+- Prepare myself for future internship and software development opportunities.
 
-A research management REST API built using Java, Spring Boot, PostgreSQL and Docker.
-
-**Key Features:**
-- RESTful API with CRUD operations.
-- PostgreSQL database integration.
-- Spring Data JPA for database management.
-- Docker Compose for containerised deployment.
-
-**Technologies:** Java · Spring Boot · PostgreSQL · Docker · Maven
-
+---
 
 ### 📫 Connect With Me
 
-- GitHub: [@eddwsbdi](https://github.com/eddwsbdi)
+I'm always interested in learning, exploring new ideas and connecting with other developers.
+
+- 💻 **GitHub:** [@eddwsbdi](https://github.com/eddwsbdi)
+- 📁 **Repositories:** [Explore My Projects](https://github.com/eddwsbdi?tab=repositories)
 
 ---
 
 ⭐ Thanks for visiting my GitHub profile!
+
+**Feel free to explore my repositories and follow my journey as I continue learning and building new projects.** 🚀
