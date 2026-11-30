@@ -1,3 +1,4 @@
+
 # Hi there, I'm Eddy! 👋
 
 ### 💻 Aspiring Full Stack Developer
@@ -10,15 +11,17 @@ I'm a Software Engineering student passionate about building web applications an
 - 🚀 Building projects to improve my programming skills.
 - 📚 Always learning and exploring new technologies.
 
+---
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&bg_color=ffffff&title_color=2563eb&text_color=374151&icon_color=2563eb&border_color=e5e7eb)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=374151&border_color=e5e7eb)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&background=ffffff&ring=2563eb&fire=f59e0b&currStreakLabel=2563eb&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280&border=e5e7eb)
 
+---
 
 ### 🛠️ Technologies & Tools
 
@@ -47,15 +50,19 @@ I'm a Software Engineering student passionate about building web applications an
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-
+---
 
 ### 📂 Featured Projects
 
-Coming soon! Stay tuned for my latest projects.
+**ResTrack – Research Management REST API**
+
+A research management REST API built using Java, Spring Boot, PostgreSQL and Docker.
+
+[View Project on GitHub](https://github.com/eddwsbdi/ResTrack-Portfolio)
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/eddwsbdi
+- GitHub: [@eddwsbdi](https://github.com/eddwsbdi)
 
 ---
 
