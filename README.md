@@ -52,13 +52,21 @@ I'm a Software Engineering student passionate about building web applications an
 
 ---
 
+
 ### 📂 Featured Projects
 
-**ResTrack – Research Management REST API**
+#### 🔬 [ResTrack – Research Management System](https://github.com/eddwsbdi/ResTrack-Portfolio)
 
 A research management REST API built using Java, Spring Boot, PostgreSQL and Docker.
 
-[View Project on GitHub](https://github.com/eddwsbdi/ResTrack-Portfolio)
+**Key Features:**
+- RESTful API with CRUD operations.
+- PostgreSQL database integration.
+- Spring Data JPA for database management.
+- Docker Compose for containerised deployment.
+
+**Technologies:** Java · Spring Boot · PostgreSQL · Docker · Maven
+
 
 ### 📫 Connect With Me
 
