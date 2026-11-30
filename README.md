@@ -3,11 +3,15 @@
 
 ### 💻 Aspiring Full Stack Developer | Software Engineering Student
 
-Welcome to my GitHub profile! I'm a Software Engineering student with an interest in building web applications, developing backend systems and exploring modern technologies.
+Welcome to my GitHub profile! 👋
 
-I enjoy learning how different technologies work together to create useful applications. Through academic projects, personal projects and hands-on practice, I'm continuously improving my programming and problem-solving skills.
+I'm a final-year Information Technology student at the School of Computing (SOC), Universiti Utara Malaysia (UUM), with a strong interest in software development and technology.
 
-My main interests are full-stack development, backend development, database management and software engineering.
+As a Software Engineering student, I'm passionate about building web applications, developing backend systems and exploring modern technologies. I enjoy learning how different technologies work together to create practical and useful applications.
+
+Throughout my academic journey, I've gained hands-on experience through university assignments, academic projects and personal development projects. These experiences have allowed me to strengthen my programming, problem-solving and technical skills while exploring different areas of software development.
+
+My main interests include full-stack development, backend development, frontend development, database management and software engineering. I'm continuously learning and looking forward to applying my knowledge to real-world projects and future opportunities in the software development industry.
 
 ---
 
