@@ -1,4 +1,4 @@
-# Hi there, I'm Edi! 👋
+# Hi there, I'm Eddy! 👋
 
 ### 💻 Aspiring Full Stack Developer
 
