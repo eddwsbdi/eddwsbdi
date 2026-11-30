@@ -13,13 +13,7 @@ I'm a Software Engineering student passionate about building web applications an
 
 ---
 
-### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&bg_color=ffffff&title_color=2563eb&text_color=374151&icon_color=2563eb&border_color=e5e7eb)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&bg_color=ffffff&title_color=2563eb&text_color=374151&border_color=e5e7eb)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&background=ffffff&ring=2563eb&fire=f59e0b&currStreakLabel=2563eb&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280&border=e5e7eb)
 
 ---
 
