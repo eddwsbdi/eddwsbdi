@@ -137,6 +137,15 @@ I use GitHub to manage my projects, track my development progress and share what
 ![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&background=ffffff&ring=BE123C&fire=E11D48&currStreakLabel=BE123C&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280&border=e5e7eb)
 
 
+### 📊 GitHub Statistics
+
+I use GitHub to manage my projects, track my development progress and share what I have been learning.
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=eddwsbdi&show_icons=true&custom_title=Eddy%27s%20GitHub%20Stats&bg_color=ffffff&title_color=BE123C&text_color=374151&icon_color=BE123C&border_color=e5e7eb)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&bg_color=ffffff&title_color=BE123C&text_color=374151&border_color=e5e7eb)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&background=ffffff&ring=BE123C&fire=E11D48&currStreakLabel=BE123C&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280&border=e5e7eb)
 
 ---
 
