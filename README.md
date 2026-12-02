@@ -131,10 +131,6 @@ I use GitHub to manage my projects, track my development progress and share what
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&custom_title=Eddy%27s%20GitHub%20Stats&bg_color=ffffff&title_color=BE123C&text_color=374151&icon_color=BE123C&border_color=e5e7eb)
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&bg_color=ffffff&title_color=BE123C&text_color=374151&icon_color=2563eb&border_color=e5e7eb)
-
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&bg_color=ffffff&title_color=BE123C&text_color=374151&border_color=e5e7eb)
 
