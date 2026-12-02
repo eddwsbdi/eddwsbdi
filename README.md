@@ -130,7 +130,7 @@ My goal is to combine these skills to develop complete, practical and maintainab
 
 I use GitHub to manage my projects, track my development progress and share what I have been learning.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eddwsbdi&show_icons=true&custom_title=Eddy%27s%20GitHub%20Stats&bg_color=ffffff&title_color=BE123C&text_color=374151&icon_color=BE123C&border_color=e5e7eb)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=eddwsbdi&show_icons=true&custom_title=Eddy%27s%20GitHub%20Stats&bg_color=ffffff&title_color=BE123C&text_color=374151&icon_color=BE123C&border_color=e5e7eb)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eddwsbdi&layout=compact&bg_color=ffffff&title_color=BE123C&text_color=374151&border_color=e5e7eb)
 
