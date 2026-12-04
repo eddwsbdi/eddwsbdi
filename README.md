@@ -1,4 +1,3 @@
-
 # Hi there, I'm Eddy! 👋
 
 ### 💻 Aspiring Full Stack Developer | Software Engineering Student
