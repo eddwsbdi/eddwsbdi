@@ -137,7 +137,6 @@ I use GitHub to manage my projects, track my development progress and share what
 ![GitHub Streak](https://streak-stats.demolab.com?user=eddwsbdi&background=ffffff&ring=BE123C&fire=E11D48&currStreakLabel=BE123C&sideLabels=374151&currStreakNum=111827&sideNums=111827&dates=6b7280&border=e5e7eb)
 
 
-
 ---
 
 ### 🎯 My Goals
