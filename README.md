@@ -85,27 +85,38 @@ I'm particularly interested in developing my skills in the following areas:
 
 Here are some of the projects I have worked on.
 
-#### 🔬 1. ResTrack – Research Management System
+#### 🔬 1. ResTrack –  Research Management System
 
-[![ResTrack Repository](https://img.shields.io/badge/GitHub-ResTrack_Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/eddwsbdi/ResTrack-Portfolio)
+[![ResTrack Repository](https://img.shields.io/badge/GitHub-ResTrack_Repository-181717?style=for-the-badge&logo=github)](https://github.com/eddwsbdi/ResTrack-Portfolio)
 
-A research management REST API developed using Java and Spring Boot, with PostgreSQL as its database.
+A full-stack web-based Research Management System developed to streamline the management of research-related information and activities.
 
-The project focuses on managing research-related information through RESTful endpoints and demonstrates backend application development, database integration and containerisation.
+ResTrack provides an integrated platform for managing research projects, organising research data and monitoring research activities through a centralised dashboard.
+
+The application features an Angular frontend, a Spring Boot backend and a PostgreSQL database. It also implements JWT-based authentication, role-based access control and containerised deployment using Docker.
 
 **Key Features:**
-- RESTful API development.
-- CRUD operations for managing application data.
-- PostgreSQL database integration.
-- Spring Data JPA for database operations.
-- Docker and Docker Compose for containerised deployment.
-- Structured backend architecture using controllers, services and repositories.
+- Full-stack web application with Angular and Spring Boot.
+- User authentication using JSON Web Tokens (JWT).
+- Role-based access control for Admin and User accounts.
+- Research project management with CRUD operations.
+- Interactive dashboard for displaying research information.
+- Notification management.
+- RESTful API development and integration.
+- PostgreSQL database integration using Spring Data JPA.
+- Responsive user interface built with Angular Material.
+- Docker and Docker Compose for application containerisation.
+- Cloud deployment using DigitalOcean.
 
 **Technologies Used:**
 
-Java · Spring Boot · Spring Data JPA · PostgreSQL · SQL · Docker · Docker Compose · Maven
 
-[View Repository](https://github.com/eddwsbdi/ResTrack-Portfolio)
+Angular · TypeScript · Angular Material · Java · Spring Boot · Spring Security · JWT · Spring Data JPA · PostgreSQL · SQL · Docker · Docker Compose · Maven · Nginx · DigitalOcean
+
+Project Links:
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/eddwsbdi/ResTrack-Portfolio)
+[![Live Application](https://img.shields.io/badge/Live-Demo-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)](http://146.190.89.67/)
 
 ---
 
