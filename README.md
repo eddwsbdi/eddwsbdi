@@ -113,7 +113,7 @@ The application features an Angular frontend, a Spring Boot backend and a Postgr
 
 Angular · TypeScript · Angular Material · Java · Spring Boot · Spring Security · JWT · Spring Data JPA · PostgreSQL · SQL · Docker · Docker Compose · Maven · Nginx · DigitalOcean
 
-Project Links:
+**Project Links:**
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/eddwsbdi/ResTrack-Portfolio) <br>
 [![Live Application](https://img.shields.io/badge/Live-Demo-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)](http://146.190.89.67/)
